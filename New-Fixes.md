@@ -4,4 +4,6 @@ Fix invisible doors generations issue for WorldgenTavern : https://github.com/qu
 
 Fix torch state generations issue for SmallCastle : https://github.com/quentin452/Arcana-RPG/issues/7
 
+Fix X-Ray bug with lamps : https://github.com/quentin452/Arcana-RPG/issues/10
+
 Small other fixes
