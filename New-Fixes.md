@@ -8,4 +8,6 @@ Fix X-Ray bug with lamps : https://github.com/quentin452/Arcana-RPG/issues/10
 
 Fix CrystalliumVillage Cannot be generated due to much larger class size , so i maked two classes instead of one to generate it
 
+Fix textures errors/broken aspect ratio errors at launch
+
 Small other fixes
