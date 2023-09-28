@@ -14,4 +14,6 @@ Fix [#9](https://github.com/quentin452/Arcana-RPG/issues/9)
 
 Fix some cascading worldgens
 
+Fix cannot join the Midnight dimension
+
 Small other fixes
