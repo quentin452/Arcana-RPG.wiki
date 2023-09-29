@@ -16,4 +16,6 @@ Fix some cascading worldgens
 
 Fix cannot join the Midnight dimension
 
+Fix leaves cannot be decayed
+
 Small other fixes
