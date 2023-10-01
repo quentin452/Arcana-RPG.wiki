@@ -12,6 +12,8 @@ Fix textures errors at launch
 
 Fix [#9](https://github.com/quentin452/Arcana-RPG/issues/9)
 
+Fix EntityTreeVillager cannot move
+
 Fix some cascading worldgens
 
 Fix cannot join the Midnight dimension
