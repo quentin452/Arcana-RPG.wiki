@@ -12,12 +12,14 @@ Fix textures errors at launch
 
 Fix [#9](https://github.com/quentin452/Arcana-RPG/issues/9)
 
-Fix EntityTreeVillager cannot move
+Fix EntityTreeVillager and EntityQuarryMaster cannot move
 
 Fix some cascading worldgens
 
 Fix cannot join the Midnight dimension
 
 Fix leaves cannot be decayed
+
+Fix paladin texture + fix Water behind the entity become invisible
 
 Small other fixes
