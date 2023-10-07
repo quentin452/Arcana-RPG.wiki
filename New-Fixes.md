@@ -22,4 +22,6 @@ Fix leaves cannot be decayed
 
 Fix paladin texture + fix Water behind the entity become invisible
 
+Fix eavily mobs spawning by adding a spawn limit to the repeater spawner, now a SpawnRepeater can spawn maximum 12 entities
+
 Small other fixes
